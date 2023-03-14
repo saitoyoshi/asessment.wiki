@@ -5,4 +5,4 @@
 あなたの名前を入力して、診断ボタンをおしてください。
 
 ## 診断結果
-[こちら](Results)
+[こちら](https://github.com/saitoyoshi/asessment/wiki/Results.md)
